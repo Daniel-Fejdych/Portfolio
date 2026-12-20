@@ -28,3 +28,14 @@ https://github.com/Daniel-Fejdych/Year-4-Dissertation-Project.git
 
 Link to an extension of my Year 4 Dissertation project, focused on improving usability by adding TTS, and adding more usable languages:
 https://github.com/Daniel-Fejdych/Year-4-Dissertation-Project-Extension.git
+
+## Open Source repositories I am corelated with:
+
+This is an open source project, aiming to create a complete world generator, that should work in general cases.
+https://github.com/Daniel-Fejdych/World_Generator
+
+This is an open source project, aiming to create an automation game in the incremental genre.
+https://github.com/Daniel-Fejdych/Increment_Automation_Game
+
+This is an open source project, aiming to create a dynamic shooter / fighter game, that has an interesting weapon progression.
+https://github.com/Daniel-Fejdych/Rebour_Defender
